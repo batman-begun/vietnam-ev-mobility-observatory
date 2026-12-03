@@ -1,0 +1,404 @@
+{
+  "vi": {
+    "lang": "vi",
+    "issue": "SỐ 01 · 03.12.2026",
+    "title": "Xe điện chạy nghề",
+    "subtitle": "Hai bánh, hai đô thị và bài toán kiếm tiền từ đội xe điện tại Việt Nam.",
+    "author": "Tâm Lê Minh",
+    "summary": "Một nghiên cứu mở về thị trường EV hai bánh cho gọi xe và giao hàng tức thời. Đọc dữ liệu, đổi giả định và xem quyết định đầu tư thay đổi ở đâu.",
+    "nav": [
+      "Thị trường",
+      "Xe & đối thủ",
+      "Kịch bản",
+      "Mô hình tài chính",
+      "Nguồn"
+    ],
+    "metrics": [
+      "Xe điện 2W bán năm 2025 theo IEA",
+      "Xe máy điện VinFast giao tại VN năm 2025",
+      "Số quý kịch bản 2027–2031"
+    ],
+    "market": "Thị trường & hai mốc gốc",
+    "vehicles": "Giá xe và cấu hình",
+    "quotes": "Giá công khai, triệu VND. Tầm chạy do hãng công bố. Dấu — là dữ liệu chưa đối chiếu được trên cùng cấu hình.",
+    "columns": [
+      "Hãng",
+      "Mẫu",
+      "Giá",
+      "Pin kèm giá",
+      "Tầm chạy công bố",
+      "Nguồn"
+    ],
+    "competitors": "10 đối thủ và hệ sinh thái để theo dõi",
+    "forecast": "Thị trường 2027–2031",
+    "scenario": "Mô hình có điều kiện. Số xe điện trên mỗi 10.000 xe chạy nghề trong một đội quy chiếu giả định, không phải số đếm hoặc dự báo đã hiệu chỉnh của thị trường.",
+    "regions": [
+      "Toàn quốc",
+      "Hà Nội",
+      "TP.HCM"
+    ],
+    "cases": [
+      "Chậm",
+      "Cơ sở",
+      "Nhanh"
+    ],
+    "economics": "Một xe phải gánh bao nhiêu chi phí?",
+    "assumptions": "Kịch bản minh họa của SME. Giá xe tham chiếu từ bảng giá công khai VinFast. Giá thuê, mức sử dụng, hao hụt thu, chi phí dịch vụ và vốn là giả định có thể chỉnh.",
+    "fields": [
+      "Giá thuê tháng/xe (VND)",
+      "Tỷ lệ cho thuê (%)",
+      "Hao hụt thu (%)",
+      "Bảo dưỡng/tháng (VND)",
+      "Mức dùng (km/tháng)",
+      "Phút mất mỗi ca",
+      "Thu nhập biên (VND/giờ)",
+      "Tiền xăng đối chứng/tháng (VND)"
+    ],
+    "outputs": [
+      "Lãi trước thuế/xe-tháng",
+      "Tỷ lệ thuê hòa vốn",
+      "Phí pin Selex G3/tháng",
+      "Giá trị giờ chạy mất/tháng"
+    ],
+    "quarters": "Tải dữ liệu quý (CSV)",
+    "pnl": "P&L và dòng tiền 20 quý (CSV)",
+    "qcols": [
+      "Quý",
+      "Xe điện / 10.000",
+      "Thay mới điện",
+      "Chỉ số chính sách",
+      "Trần hạ tầng"
+    ],
+    "source": "Sổ nguồn công khai",
+    "pdf": "Tải báo cáo PDF",
+    "sourceIntro": "Ngày khóa 03/12/2026. Các nguồn có định nghĩa, phạm vi và giới hạn riêng. Chỉ tiêu của hãng, khảo sát và số ước tính được ghi theo đúng phạm vi gốc.",
+    "sections": [
+      [
+        "Câu hỏi đầu tư",
+        "Một SME có nên bỏ vốn để cung cấp xe máy điện cho tài xế gọi xe hoặc đội giao hàng tại Việt Nam? Số đầu dùng Hà Nội và TP.HCM để kiểm tra lựa chọn địa bàn, cấu hình pin, cách bán hoặc cho thuê và quyền đổi đối tác. Đơn vị phân tích là xe-tháng, ca chạy và cụm phục vụ. 4W được ghi ở lịch sử GSM, còn consumer và 4W có business case riêng ở số sau.",
+        ""
+      ],
+      [
+        "Đọc baseline đúng mẫu số",
+        "IEA ước tính khoảng 735.000 xe điện 2W bán ở Việt Nam năm 2025, hơn 20% doanh số 2W. VinFast công bố 406.453 xe máy điện giao trong nước năm 2025. VAMM ghi 2.615.057 xe của năm thành viên. Các tập hợp này có ranh giới khác nhau. Phần food delivery có 2,1 tỷ USD GMV năm 2025 theo Momentum Works được VCCI dẫn lại, gồm giao dịch hoàn tất trên app thuộc phạm vi báo cáo. GMV là tín hiệu nhu cầu, không quy thẳng ra tiền mua xe.",
+        "IEA,VF25,VAMM,GMV"
+      ],
+      [
+        "Cuối 2026 và hai mốc genesis",
+        "GSM mở taxi điện tại Hà Nội ngày 14/04/2023 và Bike ngày 14/08/2023. TP.HCM có Bike từ 29/09/2023. Ngày 01/07/2025 là mốc áp dụng địa giới mới trong nghiên cứu, sau ngày Nghị quyết 202 có hiệu lực. Tồn lượng trước đó chỉ quy về địa giới mới nếu biết đủ phạm vi. Với VinFast, khoảng 714.006 xe điện hai bánh gồm e-scooter và e-bike là số giao toàn cầu lũy kế Q1–Q3/2026, theo chuỗi quý công bố. Nếu Q4 đạt 80–120% Q3, cả năm vào khoảng 942.000–1.056.000 xe cùng phạm vi. Đây là phép chiếu công ty, không suy ra doanh số 2W Việt Nam cuối 2026 hay đội xe chạy nghề. Theo VOV dẫn MotorcyclesData, Việt Nam tiêu thụ 1.078.723 xe máy điện trong 10 tháng 2026. Mức chênh so với số 9 tháng VnEconomy dẫn cùng nguồn là 105.476 xe. Nếu tháng 11 và 12 mỗi tháng bằng 80–120% mức đó, ước tính cuối 2026 là 1,247–1,332 triệu xe. Khoảng này phản ánh kịch bản bán hàng, chưa định lượng sai số của nguồn và chưa tách xe chạy nghề.",
+        "GSMA,GSMB,GSMH,GOV202,VF26,VFQ2,MCD,MCD9"
+      ],
+      [
+        "Từ chính sách tới ca chạy",
+        "Luật Môi trường 2020 và Quyết định 876 năm 2022 đặt hướng chuyển đổi. Luật Thủ đô, Chỉ thị 20, Nghị quyết 57 và Quyết định 13/2026 giúp xác định phạm vi và lộ trình. Từ 01/07/2026, thông báo chính thức của Hà Nội mô tả hạn chế cụ thể ở hai khu vực thuộc Hoàn Kiếm, theo loại phương tiện và thời gian. TP.HCM có đề xuất chuyển đổi xe công nghệ tại khu trung tâm từ 2028 được đưa tin tháng 5/2026. Mốc đề xuất là tín hiệu kịch bản. Với Hà Nội, cụm kiểm nghiệm ưu tiên nằm quanh vùng thí điểm Hoàn Kiếm. Với TP.HCM, ưu tiên cụm giao hàng nội đô có tuyến lặp lại và điểm hậu mãi đã xác minh.",
+        "GOV72,GOV876,GOV39,GOV20,HN57,GOV13,HANOI,HCMDRAFT"
+      ],
+      [
+        "VinFast–GSM–V-Green",
+        "Ba phía của hệ sinh thái là sản phẩm và phân phối xe, nguồn chuyến đi và phương tiện cho tài xế, cùng mạng sạc/đổi pin. V-Green được VinFast công bố đã hoàn tất lắp 4.500 trạm đổi pin đầu tiên vào tháng 1/2026. Chỉ tiêu hữu ích cho SME là số tủ tương thích có pin tại cuối tuyến đúng lúc đổi ca. Green SM từng công bố Evo đổi pin 57.000 đồng/ngày đến hết 2026, Feliz II đổi pin 67.000 đồng/ngày và cọc 3 triệu đồng trong chính sách Bike Rental. Điều khoản rút sớm và điều kiện chương trình ảnh hưởng chi phí. Ưu đãi đổi pin theo km vận doanh cũng có thời hạn. Nguồn public xác nhận sự tồn tại của chương trình, còn tỷ lệ xe hoạt động và tỷ lệ thu hồi chưa được xác định.",
+        "GSMB,GSMPLATFORM,VFPRICE,VGS,VGPRICE,GSMRENT,GSMBOOST"
+      ],
+      [
+        "Các phương án cạnh tranh",
+        "Danh sách 10 là thứ tự ưu tiên nghiên cứu theo liên quan tới SME, không phải xếp hạng thị phần. Ba đối chiếu sâu là GSM tích hợp, Grab với nhiều đối tác và Selex liên kết xe chở hàng với pin đổi. Dat Bike và Yadea mở rộng tập năm đối chiếu. PIDG công bố Dat Bike huy động Series B 26 triệu USD, dùng làm tham chiếu quy mô và không coi là định giá. Nhà máy Yadea ở Bắc Ninh công bố đầu tư giai đoạn một hơn 100 triệu USD. TAILG có dấu vết nhà máy tại Việt Nam. Aima có tín hiệu chiến lược cấp tập đoàn và vào danh sách theo dõi, chưa được xếp là đối thủ fleet tại Việt Nam. Thỏa thuận Grab–Selex, Grab–Dat Bike và Selex–ShopeeFood cho thấy đường vào nhóm tài xế, còn quy mô sử dụng thực tế cần số công khai riêng.",
+        "PIDG,YAD,TAILG,AIMA,GRAB,GRABS,GRABD,SHOPEE"
+      ],
+      [
+        "TAM, SAM và SOM",
+        "TAM thương mại cần số xe hoạt động đã khử trùng theo cửa sổ hoạt động, nhóm nghề và địa bàn. Chưa có mẫu số toàn quốc phù hợp trong nguồn khảo sát. Dùng 10.000 xe tham chiếu để kiểm tra: 4,75% thay mỗi quý cho 1.900 lượt thay/năm trong đội cố định, gồm cả xe điện và xe xăng. Nếu 15–30% lượt thay thuộc cụm có thể phục vụ và 40–60% đạt điều kiện kỹ thuật/tài chính, SAM giả định là 114–342 xe/năm cho mỗi 10.000 xe. SOM phải chặn theo nhu cầu ký được, vốn và năng lực hậu mãi, ví dụ tối đa 20 xe trong pilot. Con số khoảng 400.000 tài xế xe xăng do HIDS dẫn tại họp báo là tham chiếu quy hoạch tại TP.HCM, chưa thay được mẫu số đã khử trùng và khớp ranh giới.",
+        "HIDS,WB,APRSO"
+      ],
+      [
+        "Dự phóng theo quý",
+        "Mô hình giữ một đội quy chiếu 10.000 xe rồi tính số xe điện bị thay và số xe điện mới mỗi quý. Tỷ lệ chọn xe điện ở lượt thay bị chặn bởi năng lực hạ tầng giả định. Ba kịch bản thay cả tuổi đội xe, mức cầu và khả năng triển khai. Điểm chính sách phản ánh trạng thái và mốc địa phương trong hồ sơ, với cường độ do tác giả giả định. Tệp dữ liệu cho đủ 20 quý theo ba địa bàn và ba kịch bản. Thiếu chuỗi đội xe chạy nghề cùng định nghĩa nên chưa kiểm định hồi cứu và không gán xác suất. Quan sát cần cập nhật là số điểm phục vụ khả dụng trên tuyến, biện pháp thực thi thực tế và số xe điện hoạt động theo ca.",
+        "HANOI,HCMDRAFT,WB"
+      ],
+      [
+        "Unit economics và vốn",
+        "Tính phí Selex G3 tại 2.600 km/tháng là 1.112.400 đồng gồm VAT theo bảng giá Q4/2026. Nếu xe xăng dùng 1,75 triệu tiền xăng/tháng và một giờ chạy thêm đáng 34,6 nghìn đồng, chênh lệch năng lượng tương đương khoảng 18,4 giờ/tháng, tức 43 phút mỗi ca nếu chạy 26 ca. Đây là phép thử độ nhạy, chưa gồm khấu hao hoặc chi phí ca chạy khác. Với SME, kịch bản thuê dùng giá tài sản 22,9 triệu, giá thuê 2,2 triệu/tháng, sử dụng 85% và hao hụt thu 3,5%. Mô hình cho lãi trước thuế khoảng 695 nghìn/xe-tháng và hòa vốn ở 52,3% tỷ lệ thuê theo chi phí giả định. 20 xe cần khoảng 517 triệu trước dòng tiền hoạt động quý đầu, gồm tài sản, vốn lưu động và chi phí khởi động. Kịch bản chưa gồm VAT hoàn/thuế TNDN. Hệ số vốn là chi phí quy ước, mô hình không giả định khoản vay thực tế.",
+        "SELEX,VFPRICE,RIDERS,DIST"
+      ],
+      [
+        "GTM và quyền thay đổi",
+        "Bán xe ưu tiên thu tiền sớm và theo dõi bảo hành. Thuê ngắn hạn ưu tiên đội có tuyến lặp lại và điểm thay xe. Rent-to-own cần giá tiền mặt, lịch trả, thu hồi, điều kiện chuyển quyền, khung pháp lý và giới hạn tổn thất rõ. Hạ tầng và hậu mãi chỉ đáng dựng khi đủ mật độ dịch vụ; tự chạy logistics cần đo phần lãi sau công tài xế, hoàn/huỷ và điều độ. Pilot giả định 20 xe sau khi có khách thử, chỉ giải ngân theo đợt và chốt SLA sửa/thay, khoảng cách nạp năng lượng và giới hạn công nợ. So cùng tuyến bằng tiền trên giờ sẵn sàng, tỷ lệ ca hoàn tất và biên sau dự phòng. Khi điều khoản đổi, theo dõi chi phí chuyển nhà cung cấp và phần giờ chạy còn giữ được. Một điểm bảo dưỡng đối tác có thể phục vụ mười xe đầu tiên. Đến xe thứ một trăm, câu hỏi là bao nhiêu chiếc vẫn ra đường đúng ca nếu ngày mai điều khoản thay đổi.",
+        "FAIR,GSMRENT,GRAB"
+      ]
+    ],
+    "competitorNotes": [
+      "Xe, điểm nạp năng lượng và nguồn cuốc",
+      "Nhu cầu vận tải, nhiều nhãn xe, tài chính",
+      "Xe chở hàng và đổi pin",
+      "Tầm chạy dài, sạc tại bãi",
+      "Nhà máy và phân phối nội địa",
+      "Đại lý, thử sạc và đổi pin",
+      "Xe và kênh phân phối hiện hữu",
+      "Có dấu vết doanh số nội địa",
+      "Có dấu vết doanh số nội địa",
+      "Nhà máy tại Việt Nam, khả năng phục vụ đội xe cần xác minh"
+    ]
+  },
+  "en": {
+    "lang": "en",
+    "issue": "ISSUE 01 · DEC 2026",
+    "title": "Electric two-wheelers at work",
+    "subtitle": "Two wheels, two cities, and the economics of running commercial EV fleets in Vietnam.",
+    "author": "Tâm Lê Minh",
+    "summary": "An open research report on Vietnam’s electric two-wheelers for ride-hailing and instant delivery. Explore the evidence and change the operating assumptions.",
+    "nav": [
+      "Market",
+      "Vehicles & competitors",
+      "Scenarios",
+      "Economics",
+      "Sources"
+    ],
+    "metrics": [
+      "Vietnam electric 2W sales in 2025, IEA estimate",
+      "VinFast Vietnam e-scooter deliveries in 2025",
+      "Scenario quarters, 2027–2031"
+    ],
+    "market": "Market & baseline dates",
+    "vehicles": "Vehicles and comparable prices",
+    "quotes": "Public prices in VND million. Range claims reflect manufacturers’ tests. A dash denotes a missing matched observation.",
+    "columns": [
+      "Brand",
+      "Model",
+      "Price",
+      "Packs included",
+      "Claimed range",
+      "Sources"
+    ],
+    "competitors": "Ten companies and networks to track",
+    "forecast": "Quarterly market scenarios, 2027–2031",
+    "scenario": "Conditional model. Electric vehicles per 10,000 commercial vehicles in a hypothetical reference fleet. The series is an illustration and has not been calibrated to market fleet counts.",
+    "regions": [
+      "Vietnam",
+      "Hanoi",
+      "Ho Chi Minh City"
+    ],
+    "cases": [
+      "Slow",
+      "Base",
+      "Fast"
+    ],
+    "economics": "What does one vehicle need to earn?",
+    "assumptions": "Illustrative SME case. The asset price references VinFast’s public list. Rent, occupancy, collection loss, service and funding costs are scenario assumptions.",
+    "fields": [
+      "Monthly rent (VND)",
+      "Paid occupancy (%)",
+      "Collection loss (%)",
+      "Monthly servicing (VND)",
+      "Monthly distance (km)",
+      "Minutes lost per shift",
+      "Marginal earnings (VND/hour)",
+      "Monthly fuel comparator (VND)"
+    ],
+    "outputs": [
+      "Pre-tax profit per bike-month",
+      "Break-even occupancy",
+      "Monthly Selex G3 battery tariff",
+      "Monthly value of lost time"
+    ],
+    "quarters": "Quarterly scenarios (CSV)",
+    "pnl": "20-quarter P&L and cash flow (CSV)",
+    "qcols": [
+      "Quarter",
+      "Electric / 10,000",
+      "Electric replacements",
+      "Policy input",
+      "Infrastructure cap"
+    ],
+    "source": "Public source register",
+    "pdf": "Download report PDF",
+    "sourceIntro": "Evidence cut-off 3 December 2026. Company figures, survey observations and model estimates retain their own definitions, coverage and limitations.",
+    "sections": [
+      [
+        "Investment question",
+        "Should an SME commit capital to electric two-wheelers for ride-hailing drivers or delivery fleets in Vietnam? Hanoi and Ho Chi Minh City provide contrasting cases for siting, batteries, sales and rentals. The operating units are vehicle-month, shift and service catchment. Four-wheelers belong to the GSM chronology here. Consumer and four-wheel business cases can follow separately.",
+        ""
+      ],
+      [
+        "Read the denominators",
+        "The IEA estimates 735,000 electric two-wheelers sold in Vietnam in 2025, more than 20% of 2W sales. VinFast disclosed 406,453 domestic e-scooter deliveries. VAMM disclosed 2,615,057 sales across five members. Each figure uses a different scope. VCCI reports Momentum Works’ USD 2.1 billion 2025 food delivery GMV for completed app transactions in its coverage. It is a demand signal and cannot be mapped directly into vehicle revenue.",
+        "IEA,VF25,VAMM,GMV"
+      ],
+      [
+        "Year-end 2026 and the two baselines",
+        "GSM began taxi service in Hanoi on 14 April 2023 and Bike on 14 August. HCMC Bike followed on 29 September. The geographic baseline is 1 July 2025, the administrative start date after the reorganisation under Resolution 202. Older observations retain their original boundaries unless a concordance supports aggregation. VinFast publicly reported 714,006 combined global e-scooter and e-bike deliveries through Q3 2026. Applying 80–120% of Q3 to Q4 yields roughly 942,000–1,056,000 for the year. This conditional company estimate cannot identify domestic EV two-wheeler sales or working fleet stock. MotorcyclesData, as reported by VOV, puts Vietnam electric motorcycle sales at 1,078,723 in the first ten months of 2026. This exceeds the same provider’s nine-month figure reported by VnEconomy by 105,476. If both November and December reach 80–120% of that difference, the year-end estimate is 1.247–1.332 million. This scenario range excludes measurement error and has no end-use split.",
+        "GSMA,GSMB,GSMH,GOV202,VF26,VFQ2,MCD,MCD9"
+      ],
+      [
+        "From legislation to a working shift",
+        "The 2020 Environmental Protection Law and Decision 876 set the direction. The Capital Law, Directive 20, Hanoi Resolution 57 and Decision 13/2026 help identify scope and timing. Hanoi’s implementation notice identifies specific measures in two Hoàn Kiếm areas from 1 July 2026, by vehicle type and time. May 2026 reporting describes a HCMC proposal targeting central-area platform vehicles from 2028. Model it as a proposal. Test the area near Hanoi’s pilot and an inner-HCMC delivery cluster with repeated routes and demonstrable service coverage.",
+        "GOV72,GOV876,GOV39,GOV20,HN57,GOV13,HANOI,HCMDRAFT"
+      ],
+      [
+        "VinFast–GSM–V-Green",
+        "The network connects vehicle supply and distribution, trips and vehicle access for drivers, and charging or swapping. In January 2026 VinFast said V-Green had installed its first 4,500 swap stations. For an SME, the useful measure is compatible inventory on its actual routes at shift change. Green SM Bike Rental quoted VND 57,000 a day for Evo swap through year-end 2026, VND 67,000 for Feliz II swap, and a VND 3 million deposit under the published programme. Exit terms and eligibility matter. Distance-linked battery support is time-limited. Public documents show the offers exist. Active vehicle and repossession rates remain unresolved.",
+        "GSMB,GSMPLATFORM,VFPRICE,VGS,VGPRICE,GSMRENT,GSMBOOST"
+      ],
+      [
+        "Competitive options",
+        "The ten names are ordered by screening relevance to an entrant, not market share. Compare GSM’s integrated stack, Grab’s partner-led distribution and Selex’s cargo-and-swap offer first. Expand to Dat Bike and Yadea. PIDG reports USD 26 million raised by Dat Bike in its Series B, a scale proxy rather than a valuation. Yadea announced over USD 100 million in phase-one Bac Ninh investment. TAILG has disclosed a Vietnam factory. Aima appears on the foreign watchlist on the strength of a corporate strategy signal. Its Vietnam fleet entry remains unverified. Grab–Selex, Grab–Dat Bike and Selex–ShopeeFood public announcements establish routes to drivers. They do not resolve active usage.",
+        "PIDG,YAD,TAILG,AIMA,GRAB,GRABS,GRABD,SHOPEE"
+      ],
+      [
+        "TAM, SAM and SOM",
+        "Commercial TAM requires deduplicated active vehicles with a common observation window, work type and geography. National coverage remains unresolved. In a 10,000-vehicle reference fleet, a 4.75% quarterly replacement rate gives 1,900 annual replacement events across electric and petrol vehicles. If 15–30% sit in reachable clusters and 40–60% meet technical and financing conditions, illustrative SAM is 114–342 annual vehicles per 10,000. SOM is capped by contracted demand, cash and service capacity, illustrated by a 20-vehicle pilot. The approximately 400,000 petrol-using app drivers cited in HCMC’s public HIDS briefing are a planning reference with unresolved unique active count and boundary fit.",
+        "HIDS,WB,APRSO"
+      ],
+      [
+        "Quarterly projection",
+        "A fixed 10,000-vehicle fleet tracks retired electric units and new electric replacements. Assumed infrastructure caps the electric share of replacements. Three scenarios vary replacement rates, demand and deployment. Policy inputs reflect published stages with analyst-assigned intensities. The file covers 20 quarters across three scenarios and three geographic lenses. The lack of a consistent commercial fleet series prevents backtesting and assigning probabilities. Update using available on-route service, implemented measures and active electric vehicles by shift.",
+        "HANOI,HCMDRAFT,WB"
+      ],
+      [
+        "Unit economics and funding",
+        "At 2,600 km a month, Selex G3 costs VND 1,112,400 including VAT on the published Q4 tariff. With a VND 1.75m monthly petrol comparator and VND 34,600 per additional working hour, energy savings correspond to around 18.4 hours monthly or 43 minutes per shift over 26 shifts. This sensitivity excludes depreciation and other trip costs. The rental case assumes a VND 22.9m asset, VND 2.2m monthly rent, 85% paid occupancy and 3.5% collection loss. Illustrative pre-tax profit is VND 695,000 per bike-month, with 52.3% break-even occupancy. Twenty bikes need about VND 517m before first-quarter operating inflows, including assets, working capital and setup. The model excludes recoverable VAT and income tax effects. Funding cost is imputed without assuming an actual loan.",
+        "SELEX,VFPRICE,RIDERS,DIST"
+      ],
+      [
+        "Go-to-market and switching rights",
+        "Sell outright when collections and warranty costs can be priced. For short rentals, start with recurring routes and replacement access. Rent-to-own needs cash price, payment and repossession rules, title transfer and a loss cap. Own infrastructure where route density supports it. Running logistics adds labour, cancellations, returns and dispatch costs. Stage a 20-bike test after initial customer commitments. Agree on repair and replacement times, charging access and credit limits. Measure usable hours, shift completion and contribution after reserves on comparable routes. A partner workshop can keep the first ten bikes on the road. At bike one hundred, the question is how many still make tomorrow’s shift if the terms change overnight.",
+        "FAIR,GSMRENT,GRAB"
+      ]
+    ]
+  },
+  "zh": {
+    "lang": "zh-CN",
+    "issue": "第 01 期 · 2026 年 12 月",
+    "title": "跑单的电动两轮车",
+    "subtitle": "两轮车、两座城市与越南商业电动车队的运营经济性。",
+    "author": "Tâm Lê Minh",
+    "summary": "一份开放研究报告，聚焦越南网约摩托车与即时配送。读者可核查公开数据，并自行调整模型假设。",
+    "nav": [
+      "市场",
+      "车型与对手",
+      "市场情景",
+      "财务模型",
+      "资料来源"
+    ],
+    "metrics": [
+      "2025 年越南电动两轮车销量，IEA 估算",
+      "2025 年 VinFast 越南电动摩托车交付量",
+      "2027–2031 年季度情景"
+    ],
+    "market": "市场与两个基准日期",
+    "vehicles": "车型与可比价格",
+    "quotes": "公开价格以百万越南盾计。续航为厂商公布值，横线表示缺少同配置可核对数据。",
+    "columns": [
+      "品牌",
+      "车型",
+      "价格",
+      "标配电池数",
+      "标称续航",
+      "来源"
+    ],
+    "competitors": "值得追踪的十家企业与网络",
+    "forecast": "2027–2031 年季度情景",
+    "scenario": "条件模型。以一万辆营运车辆为假想基准车队，模拟其中电动车数量。模型尚未用市场车队数据校准。",
+    "regions": [
+      "越南全国",
+      "河内",
+      "胡志明市"
+    ],
+    "cases": [
+      "慢速",
+      "基准",
+      "快速"
+    ],
+    "economics": "一辆车要赚多少钱？",
+    "assumptions": "中小企业示例。车辆购置价参考 VinFast 公开价目表。租金、出租率、回款损失、维修及资金成本均可调整。",
+    "fields": [
+      "月租（越南盾）",
+      "付费出租率（%）",
+      "回款损失（%）",
+      "月维修费（越南盾）",
+      "月里程（公里）",
+      "每班损失时间（分钟）",
+      "边际每小时收入（越南盾）",
+      "对比月油费（越南盾）"
+    ],
+    "outputs": [
+      "每车月税前利润",
+      "盈亏平衡出租率",
+      "Selex G3 每月换电费",
+      "每月损失工时的价值"
+    ],
+    "quarters": "下载季度情景（CSV）",
+    "pnl": "下载 20 季度损益与现金流（CSV）",
+    "qcols": [
+      "季度",
+      "每万辆中的电动车",
+      "新增替换电动车",
+      "政策参数",
+      "基础设施上限"
+    ],
+    "source": "公开资料登记表",
+    "pdf": "下载报告 PDF",
+    "sourceIntro": "资料截至 2026 年 12 月 3 日。企业披露、调查和模型估算分别保留原有定义、适用范围及局限。",
+    "sections": [
+      [
+        "投资问题",
+        "中小企业是否应该投入资金，向越南网约摩托车司机或配送车队供应电动车？首期以河内和胡志明市为例，比较区域、动力电池、销售与租赁。分析单位为单车月、工作班次和服务片区。四轮车只用于交代 GSM 的发展时间线，消费市场及四轮营运另有各自的投资问题。",
+        ""
+      ],
+      [
+        "先看统计口径",
+        "IEA 估算越南 2025 年售出约 73.5 万辆电动两轮车，占两轮车销量超过 20%。VinFast 披露在越南交付 406,453 辆电动摩托车，VAMM 披露其五家成员售出 2,615,057 辆。三组数据口径有别。VCCI 援引 Momentum Works 数据称，2025 年报告覆盖的外卖平台已完成交易总额为 21 亿美元。该金额提供需求线索，无法直接换算成车辆收入。",
+        "IEA,VF25,VAMM,GMV"
+      ],
+      [
+        "2026 年末与两个基准日期",
+        "GSM 于 2023 年 4 月 14 日在河内开通电动出租车，8 月 14 日开通电动摩托车服务，9 月 29 日在胡志明市开通 Bike。新行政区划下的地方政府于 2025 年 7 月 1 日开始运作。旧数据保留原有边界，只有范围可核对时才转至新口径。2026 年前三季度 VinFast 全球电动摩托车和电动自行车合计交付 714,006 辆。若第四季度为第三季度的 80%–120%，全年约为 94.2 万至 105.6 万辆。该估算仅限企业全球同口径数据。 据 VOV 援引 MotorcyclesData，越南 2026 年前 10 个月电动摩托车销量为 1,078,723 辆。与 VnEconomy 援引同一机构的前九个月数据相比，差值为 105,476 辆。若 11 月和 12 月各达到该差值的 80%–120%，全年约为 124.7 万至 133.2 万辆。该区间仅反映销量情景，未量化数据误差，也未区分营运车辆。",
+        "GSMA,GSMB,GSMH,GOV202,VF26,VFQ2,MCD,MCD9"
+      ],
+      [
+        "从政策走到实际班次",
+        "2020 年《环境保护法》和第 876 号决定提出了方向。《首都法》、第 20 号指示、河内第 57 号决议及第 13/2026 号决定有助于确定适用范围和时间。河内官方公告自 2026 年 7 月 1 日在还剑坊两个区域按车辆类别和时段采取限制。2026 年 5 月公开报道的胡志明市方案提议自 2028 年在中心片区推动平台营运车辆转换。建议仍属情景输入。河内优先观察试点周边，胡志明市则筛选路线可重复且售后网点可核实的中心城区配送片区。",
+        "GOV72,GOV876,GOV39,GOV20,HN57,GOV13,HANOI,HCMDRAFT"
+      ],
+      [
+        "VinFast–GSM–V-Green 生态",
+        "这一生态将车型与分销、平台订单与车辆获取、充换电网络接在一起。VinFast 于 2026 年 1 月披露 V-Green 已安装首批 4,500 座换电站。对运营商而言，更有用的指标是交班时沿线兼容电池的可获得性。Green SM Bike Rental 曾公布 Evo 换电版日租 57,000 越南盾，有效至 2026 年末，Feliz II 换电版日租 67,000 越南盾，两者项目押金为 300 万越南盾。提前退出、资格和换电补贴期限均影响实际成本。公开资料目前不能确定活跃车辆或收车比例。",
+        "GSMB,GSMPLATFORM,VFPRICE,VGS,VGPRICE,GSMRENT,GSMBOOST"
+      ],
+      [
+        "竞合选择",
+        "十家企业按对进入者的研究价值筛选。优先比较 GSM 的一体化体系、Grab 通过伙伴触达司机的方式，以及 Selex 的载货车型与换电。随后加入 Dat Bike 和雅迪。PIDG 披露 Dat Bike B 轮融资总额 2,600 万美元，可用于业务规模参照。雅迪公布北宁项目一期投资超 1 亿美元。台铃披露越南工厂，爱玛有集团战略信号，后者在越南营运车队业务仍待核实。Grab 与 Selex、Dat Bike，以及 Selex 与 ShopeeFood 的公开合作，说明了触达司机的路径。实际使用规模需单独核实。",
+        "PIDG,YAD,TAILG,AIMA,GRAB,GRABS,GRABD,SHOPEE"
+      ],
+      [
+        "TAM、SAM 与 SOM",
+        "商业车辆市场需要按相同活跃周期、职业与地域统计去重车辆。公开资料仍不足以确定全国分母。以一万辆为基准，季度更换率 4.75% 对应每年 1,900 次燃油和电动车更换。如果 15%–30% 的更换发生在可服务片区，其中 40%–60% 符合技术和资金条件，则每万辆对应每年 114–342 辆的假设 SAM。SOM 取决于签约需求、资金与售后容量，示例首批 20 辆。胡志明市公开简报中 HIDS 提到约 40 万名使用燃油车的平台司机，该数字属规划参照，仍需核实去重、活跃状态和地域范围。",
+        "HIDS,WB,APRSO"
+      ],
+      [
+        "季度情景",
+        "以固定的一万辆车队计算每季度退出和新增替换的电动车。基础设施假设构成新增转换率上限。三种情景改变车辆更换、需求和部署速度。法规阶段来自公开资料，政策强度为分析参数。表格覆盖三种地域视角、三种情景及 20 个季度。缺少统一口径的营运车队历史序列，暂未做回测或赋予概率。更新指标包括沿线服务可用性、政策实际执行和分班次活跃车辆。",
+        "HANOI,HCMDRAFT,WB"
+      ],
+      [
+        "单车经济性和资金",
+        "按 2026 年第四季度公布的费率，Selex G3 在月行驶 2,600 公里时含税费用为 1,112,400 越南盾。若月油费为 175 万越南盾，一小时有效工作值 34,600 越南盾，能源支出差相当于每月 18.4 小时，按 26 班计约每班 43 分钟。该测算未含折旧和其他跑单成本。租赁示例采用 2,290 万购置价、220 万月租、85% 付费出租率和 3.5% 回款损失，单车月税前利润约 69.5 万越南盾，出租率盈亏平衡点为 52.3%。20 辆车在收到首季经营现金流前需约 5.17 亿越南盾，包括车辆、营运资金和筹备费用。可抵扣增值税与所得税未计，资金成本为估算值。",
+        "SELEX,VFPRICE,RIDERS,DIST"
+      ],
+      [
+        "进入市场与退出选择",
+        "卖车可先回款，同时要算保修；短租优先选择固定线路和有替换车辆的车队。租购结合要明确还款、收回、过户和损失上限。服务密度足够时再考虑自建网点。自营物流另有司机、取消、退单及调度成本。取得初步客户承诺后，以 20 辆为分批试点，提前约定维修和换车时间、补能距离和欠款限额。同一路线比较可用工时、完成班次和扣除准备金后的贡献。合作网点可以让前十辆车按时上路。到了第一百辆，如果明天条款变了，还有多少辆能按时出车？",
+        "FAIR,GSMRENT,GRAB"
+      ]
+    ],
+    "competitorNotes": [
+      "车型、补能和订单体系",
+      "多品牌与金融合作",
+      "载货车型与换电",
+      "长续航及集中充电",
+      "本地生产及渠道规模",
+      "经销商、充电和换电尝试",
+      "既有车型和渠道",
+      "有本地销售证据",
+      "有本地销售证据",
+      "在越南设厂，车队服务待核实"
+    ]
+  }
+}

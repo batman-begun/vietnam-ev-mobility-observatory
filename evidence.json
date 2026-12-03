@@ -1,0 +1,411 @@
+{
+  "metrics": [
+    [
+      "IEA",
+      "2025",
+      "Vietnam",
+      "Electric two-wheeler sales estimate",
+      "735000",
+      "vehicles",
+      "All uses. IEA Global EV Outlook 2026, chapter 3. Sales share greater than 20%."
+    ],
+    [
+      "VAMM",
+      "2025",
+      "Vietnam",
+      "Sales of five VAMM members",
+      "2615057",
+      "vehicles",
+      "Member coverage only, includes member EV products. Not an all-market denominator."
+    ],
+    [
+      "VF25",
+      "2025",
+      "Vietnam",
+      "VinFast e-scooter deliveries",
+      "406453",
+      "vehicles",
+      "Company reported domestic deliveries. Not active fleet or installed stock."
+    ],
+    [
+      "VFQ2",
+      "2026Q1",
+      "Global",
+      "VinFast e-scooter and e-bike deliveries",
+      "143136",
+      "vehicles",
+      "Combined class and group reporting geography."
+    ],
+    [
+      "MCD9",
+      "2026 Jan–Sep",
+      "Vietnam",
+      "Electric motorcycle sales estimate",
+      "973247",
+      "vehicles",
+      "MotorcyclesData via VnEconomy. No commercial use split."
+    ],
+    [
+      "MCD",
+      "2026 Jan–Oct",
+      "Vietnam",
+      "Electric motorcycle sales estimate",
+      "1078723",
+      "vehicles",
+      "MotorcyclesData via VOV. All reported uses."
+    ],
+    [
+      "VF26",
+      "2026Q2",
+      "Global",
+      "VinFast e-scooter and e-bike deliveries",
+      "286039",
+      "vehicles",
+      "Combined class. Do not compare directly with Vietnam scooter-only series."
+    ],
+    [
+      "VF26",
+      "2026Q3",
+      "Global",
+      "VinFast e-scooter and e-bike deliveries",
+      "284831",
+      "vehicles",
+      "Unaudited filing, combined class."
+    ],
+    [
+      "HIDS",
+      "2025-07",
+      "HCMC study scope",
+      "Public planning reference for petrol-using app drivers",
+      "400000",
+      "drivers",
+      "Rounded public briefing citing HIDS and three platforms. Active window, deduplication and boundary alignment unverified."
+    ],
+    [
+      "GMV",
+      "2025",
+      "Vietnam",
+      "Food delivery GMV estimate",
+      "2100000000",
+      "USD",
+      "Momentum Works via VCCI, completed orders on apps in covered market. Not vehicle or rider revenue."
+    ],
+    [
+      "VGS",
+      "2026-01-15",
+      "Vietnam",
+      "First V-Green swap stations installed, company announced",
+      "4500",
+      "stations",
+      "Announced installation. Station availability, compatibility and local inventory are different metrics."
+    ],
+    [
+      "RIDERS",
+      "2026 reporting",
+      "Vietnam survey coverage",
+      "Reported common daily gross receipts",
+      "318000",
+      "VND/day",
+      "Survey of over 400 riders reported by Nhân Dân. 9.2 hours cited; no claim of local or hourly causal estimate."
+    ]
+  ],
+  "events": [
+    [
+      "2020-11-17",
+      "VN",
+      "GOV72",
+      "Law 72/2020/QH14",
+      "Enacted framework"
+    ],
+    [
+      "2022-07-22",
+      "VN",
+      "GOV876",
+      "Decision 876/QĐ-TTg",
+      "National programme"
+    ],
+    [
+      "2023-04-14",
+      "HN",
+      "GSMA",
+      "GSM electric taxi starts",
+      "Market launch"
+    ],
+    [
+      "2023-08-14",
+      "HN",
+      "GSMB",
+      "GSM Bike starts; both vehicle classes launched",
+      "Market genesis"
+    ],
+    [
+      "2023-09-29",
+      "HCMC",
+      "GSMH",
+      "GSM Bike starts in HCMC",
+      "Market launch"
+    ],
+    [
+      "2023-10-25",
+      "HCMC",
+      "SHOPEE",
+      "Selex–ShopeeFood collaboration",
+      "Announced deployment"
+    ],
+    [
+      "2024-06-28",
+      "HN",
+      "GOV39",
+      "Capital Law 39/2024/QH15",
+      "Enacted framework"
+    ],
+    [
+      "2024-10-01",
+      "Multi-city",
+      "GSMPLATFORM",
+      "GSM Bike Platform announced",
+      "Platform launch"
+    ],
+    [
+      "2024-11-15",
+      "VN",
+      "GOV19",
+      "Decision 19/2024/QĐ-TTg",
+      "Production/import standards schedule"
+    ],
+    [
+      "2025-06-12",
+      "VN",
+      "GOV202",
+      "Resolution 202 takes effect",
+      "Enacted"
+    ],
+    [
+      "2025-07-01",
+      "VN",
+      "GOV202",
+      "Post-reorganisation administrations start",
+      "Geographic genesis"
+    ],
+    [
+      "2025-07-12",
+      "VN",
+      "GOV20",
+      "Directive 20/CT-TTg",
+      "Central direction"
+    ],
+    [
+      "2025-10-02",
+      "VN",
+      "GRABS",
+      "Grab–Selex memorandum",
+      "Announced partnership"
+    ],
+    [
+      "2025-10-30",
+      "VN",
+      "GRABD",
+      "Grab–Dat Bike memorandum",
+      "Announced partnership"
+    ],
+    [
+      "2025-12-10",
+      "HN",
+      "HN57",
+      "Resolution 57 takes effect",
+      "Local legal framework"
+    ],
+    [
+      "2026-01-15",
+      "VN",
+      "VGS",
+      "VinFast announces new models and first swap installations",
+      "Company disclosure"
+    ],
+    [
+      "2026-03-01",
+      "Bắc Ninh",
+      "YAD",
+      "Yadea plant inaugurated",
+      "Company disclosure"
+    ],
+    [
+      "2026",
+      "VN",
+      "GOV13",
+      "Decision 13/2026/QĐ-TTg",
+      "In-use emission standards schedule"
+    ],
+    [
+      "2026-05-30",
+      "HCMC",
+      "HCMDRAFT",
+      "Draft transition measures reported",
+      "Proposal"
+    ],
+    [
+      "2026-07-01",
+      "HN",
+      "HANOI",
+      "Initial measures in two Hoàn Kiếm areas",
+      "Local implementation announced"
+    ],
+    [
+      "2026-12-01",
+      "HN",
+      "SHOPEE26",
+      "ShopeeFood EV onboarding promotion starts",
+      "Temporary offer"
+    ],
+    [
+      "2026-12-02",
+      "VN",
+      "VFPRICE",
+      "VinFast revised retail prices effective",
+      "Price list"
+    ]
+  ],
+  "vehicles": [
+    [
+      "VinFast",
+      "Evo Grand II",
+      22.9,
+      "1",
+      "262",
+      "2 packs, OEM test",
+      "VFPRICE",
+      "VFSPEC",
+      "charge"
+    ],
+    [
+      "Dat Bike",
+      "Quantum S3",
+      34.9,
+      "1",
+      "200",
+      "OEM rating",
+      "DATPRICE",
+      "DAT",
+      "charge"
+    ],
+    [
+      "Selex",
+      "Camel 2",
+      28.4,
+      "0",
+      null,
+      "Charger also excluded",
+      "SELEX",
+      "SELEX",
+      "swap"
+    ],
+    [
+      "Honda",
+      "ICON e: (high trim)",
+      20.52,
+      "1",
+      null,
+      "8% VAT tariff",
+      "ICON",
+      "ICON",
+      "charge"
+    ],
+    [
+      "Yamaha",
+      "NEO’s 2026",
+      36.9,
+      null,
+      null,
+      "Suggested retail",
+      "YAMAHA",
+      "YAMAHA",
+      "charge"
+    ],
+    [
+      "Honda",
+      "UC3",
+      null,
+      null,
+      null,
+      "CHAdeMO 2W; verify current offer",
+      "HONDA",
+      "HONDA",
+      "charge"
+    ],
+    [
+      "YADEA",
+      "Velax P",
+      null,
+      null,
+      null,
+      "Model listing; obtain comparable quote",
+      "YVEL",
+      "YVEL",
+      "charge"
+    ]
+  ],
+  "competitors": [
+    [
+      "VinFast · GSM · V-Green",
+      "Vehicle, network and demand",
+      "GSMB",
+      "VF25",
+      "VGS"
+    ],
+    [
+      "Grab partner network",
+      "Ride/delivery demand, multiple brands and financing",
+      "GRAB",
+      "GRABS",
+      "GRABD"
+    ],
+    [
+      "Selex",
+      "Cargo, swap and delivery partnerships",
+      "SELEX",
+      "SHOPEE",
+      "GRABS"
+    ],
+    [
+      "Dat Bike",
+      "Long-range charge-at-base and driver acquisition",
+      "DAT",
+      "PIDG",
+      "GRABD"
+    ],
+    [
+      "YADEA",
+      "Local production and potential channel scale",
+      "YAD",
+      "YVEL",
+      "GRAB"
+    ],
+    [
+      "Honda",
+      "Existing dealer system, charge and swap experiments",
+      "HONDA",
+      "ICON"
+    ],
+    [
+      "Yamaha",
+      "Existing vehicle and dealer capabilities",
+      "YAMAHA",
+      "VAMM"
+    ],
+    [
+      "PEGA",
+      "Visible in domestic market evidence",
+      "IEA"
+    ],
+    [
+      "Dibao",
+      "Visible in domestic market evidence",
+      "IEA"
+    ],
+    [
+      "TAILG",
+      "Vietnam factory evidence; verify local fleet service",
+      "TAILG"
+    ]
+  ]
+}

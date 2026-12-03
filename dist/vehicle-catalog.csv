@@ -1,0 +1,8 @@
+"brand","model","price_vnd_m","packs_included","claimed_range_km","configuration","price_source_id","spec_source_id","energy_type"
+"VinFast","Evo Grand II","22.9","1","262","2 packs, OEM test","VFPRICE","VFSPEC","charge"
+"Dat Bike","Quantum S3","34.9","1","200","OEM rating","DATPRICE","DAT","charge"
+"Selex","Camel 2","28.4","0","","Charger also excluded","SELEX","SELEX","swap"
+"Honda","ICON e: (high trim)","20.52","1","","8% VAT tariff","ICON","ICON","charge"
+"Yamaha","NEO’s 2026","36.9","","","Suggested retail","YAMAHA","YAMAHA","charge"
+"Honda","UC3","","","","CHAdeMO 2W; verify current offer","HONDA","HONDA","charge"
+"YADEA","Velax P","","","","Model listing; obtain comparable quote","YVEL","YVEL","charge"
