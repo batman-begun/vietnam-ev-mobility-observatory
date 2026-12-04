@@ -1,11 +1,46 @@
 <!doctype html>
 <html lang="vi">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Open public-source research on commercial electric two-wheelers in Vietnam, by Tâm Lê Minh.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#152b2a">
+<meta name="description" content="Bản đồ 3D khám phá nghiên cứu mở về xe điện chạy nghề ở Việt Nam. Vietnam EV Mobility Observatory, by Tâm Lê Minh.">
 <title>Vietnam EV Mobility Observatory</title>
-<link rel="stylesheet" href="style.css">
-<div id="app"></div>
-<noscript>JavaScript is required for the interactive model. <a href="report-vi.pdf">VI PDF</a> · <a href="report-en.pdf">EN PDF</a> · <a href="report-zh.pdf">中文 PDF</a></noscript>
-<script src="data.js"></script><script src="model.js"></script><script src="app.js"></script>
-</html>
+<link rel="stylesheet" href="diorama.css">
+<script type="module" src="map.js"></script>
+</head>
+<body>
+<main class="atlas">
+  <div id="viewport" class="viewport">
+    <canvas id="world" tabindex="0" aria-describedby="gesture"></canvas>
+    <div id="pins" class="pins"></div>
+    <div id="compass" class="compass" aria-hidden="true"><span>N</span><i></i></div>
+    <p id="map-status" class="map-status" role="status"></p>
+  </div>
+  <header class="mast">
+    <a class="identity" href="./" aria-label="Vietnam EV Mobility Observatory"><span class="brand-mark" aria-hidden="true"></span><span>VIETNAM EV<span class="word-space"> MOBILITY</span><small>OBSERVATORY</small></span></a>
+    <nav class="languages" aria-label="Language">
+      <button type="button" data-language="vi">VI</button>
+      <button type="button" data-language="en">EN</button>
+      <button type="button" data-language="zh">中文</button>
+    </nav>
+  </header>
+  <div id="intro" class="intro"><p id="edition"></p><h1 id="title">Xe điện chạy nghề</h1><p id="tagline"></p><span class="byline">Tâm Lê Minh</span></div>
+  <div class="map-tools">
+    <button type="button" id="home"><span aria-hidden="true">⌖</span><span id="home-label"></span></button>
+  </div>
+  <aside id="district" class="district" hidden>
+    <button id="close-district" class="close" type="button"><span aria-hidden="true">×</span></button>
+    <p id="district-type" class="district-type"></p>
+    <h2 id="district-title"></h2>
+    <p id="district-summary"></p>
+    <div id="district-data" class="district-data"></div>
+    <a id="district-link" class="primary-link" href="report.html"></a>
+  </aside>
+  <footer class="dock">
+    <div class="dock-top"><p id="gesture"></p><a id="read-report" href="report.html">Đọc báo cáo</a></div>
+    <nav id="districts" class="districts" aria-label="Districts"></nav>
+  </footer>
+  <noscript><p class="no-js">JavaScript · <a href="report.html?lang=vi">VI</a> · <a href="report.html?lang=en">EN</a> · <a href="report.html?lang=zh">中文</a></p></noscript>
+</main>
+</body></html>

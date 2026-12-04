@@ -2,6 +2,8 @@ const {copy,evidence,sources} = window.observatory;
 const app=document.querySelector('#app');
 const state={lang:['vi','en','zh'].includes(new URLSearchParams(location.search).get('lang'))?new URLSearchParams(location.search).get('lang'):'vi',region:'hn',scenario:'base',filter:'all',limit:10,params:{...model.initial}};
 const anchors=['market','vehicles','forecast','economics','sources'];
+const requestedSection = location.hash.slice(1);
+const mapLinkLabels = {vi:'Bản đồ 3D',en:'3D map',zh:'3D 地图'};
 const configKeys=['rent','use','loss','service','km','downtime','hourly','petrol'];
 const limits=[[0,20000000,50000],[0,100,1],[0,100,.5],[0,5000000,50000],[0,12000,100],[0,360,1],[1,200000,100],[0,10000000,10000]];
 const escapeHTML=(x)=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -17,7 +19,7 @@ function draw() {
   app.innerHTML='<header class="mast"><div class="wrap"><div class="top"><span class="brand">Vietnam EV Mobility Observatory</span><div class="langs">'+[['vi','VI'],['en','EN'],['zh','中文']].map(([id,title])=>'<button type="button" data-lang="'+id+'" aria-pressed="'+(state.lang===id)+'">'+title+'</button>').join('')+'</div></div>'+
     '<div class="hero"><div><div class="issue">'+c.issue+'</div><h1>'+c.title+'</h1><p class="deck">'+c.subtitle+'</p><p>'+c.summary+'</p><p><strong>'+c.author+'</strong></p></div>'+
     '<div class="map"><svg viewBox="0 0 280 240" role="img" aria-label="'+l[5]+'"><path class="map-bg" d="M98 22l36 6 19 20 24 5-16 18-22 9 11 20 21 20 12 26 0 25-13 19-23 16-10 16-23-4-10 10-17-12 5-18 25-22 10-25-13-22-15-25-17-20-11-29 13-9z"/><path d="M128 57Q87 125 136 183" fill="none" stroke="currentColor" stroke-dasharray="5 5"/><circle class="active-point" cx="128" cy="57" r="6"/><circle class="active-point" cx="136" cy="183" r="6"/><text x="143" y="56" fill="currentColor" font-size="13">'+c.regions[1]+'</text><text x="150" y="187" fill="currentColor" font-size="13">'+(state.lang==='en'?'HCMC':c.regions[2])+'</text></svg><div class="mini-links"><button data-region="hn">'+c.regions[1]+'</button><button data-region="hcm">'+c.regions[2]+'</button></div></div></div></div></header>'+
-    '<nav><div class="wrap nav">'+anchors.map((id,i)=>'<a href="#'+id+'">'+c.nav[i]+'</a>').join('')+'<a href="report-'+state.lang+'.pdf">'+c.pdf+'</a></div></nav>'+
+    '<nav><div class="wrap nav">'+anchors.map((id,i)=>'<a href="#'+id+'">'+c.nav[i]+'</a>').join('')+'<a href="./?lang='+state.lang+'">'+mapLinkLabels[state.lang]+'</a><a href="report-'+state.lang+'.pdf">'+c.pdf+'</a></div></nav>'+
     '<main class="wrap"><div class="numbers">'+[735000,406453,20].map((v,i)=>'<div><b>'+nf(v)+'</b><small>'+c.metrics[i]+'</small></div>').join('')+'</div>'+
     '<section id="market"><h2>'+c.market+'</h2><div class="story">'+c.sections.slice(0,4).map(article).join('')+'</div><details><summary>'+l[4]+'</summary><ul>'+evidence.events.map(row=>'<li>'+row[0]+' · '+row[1]+' · '+escapeHTML(row[3])+' '+cite([row[2]])+'</li>').join('')+'</ul></details></section>'+
     '<section id="vehicles"><h2>'+c.vehicles+'</h2><p>'+c.quotes+'</p><div class="tools"><label>'+c.columns[1]+' <select id="vehicle-filter">'+['all','charge','swap'].map((id,i)=>'<option value="'+id+'" '+(id===state.filter?'selected':'')+'>'+l[i]+'</option>').join('')+'</select></label></div><div id="vehicle-table"></div><div class="story">'+c.sections.slice(4,6).map(article).join('')+'</div><h3 style="margin-top:18px">'+c.competitors+'</h3><div class="tools"><label>'+l[3]+' <select id="competitor-limit">'+[3,5,10].map(x=>'<option '+(x===state.limit?'selected':'')+'>'+x+'</option>').join('')+'</select></label></div><ol id="watch-list" class="watch"></ol></section>'+
@@ -64,3 +66,7 @@ app.addEventListener('input',e=>{
   state.params[key]=bounded/(key==='use'||key==='loss'?100:1);showEconomics();
 });
 draw();
+
+if (anchors.includes(requestedSection) || document.getElementById(requestedSection)) {
+  requestAnimationFrame(() => document.getElementById(requestedSection)?.scrollIntoView());
+}

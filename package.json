@@ -1,0 +1,6 @@
+{
+  "name": "vietnam-ev-mobility-observatory",
+  "private": true,
+  "scripts": {"build": "node build.cjs && node build-map.cjs"},
+  "dependencies": {"three": "0.180.0"}
+}

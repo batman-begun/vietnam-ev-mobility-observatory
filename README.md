@@ -6,7 +6,7 @@ Issue 01, December 2026. An open, public-source commercial assessment of electri
 
 ## Reproduce
 
-Use Node.js 18+ to run `node build.cjs`. The command assembles the static report and validates the scenario bounds, source joins and tariff calculations. Open `dist/index.html` in a browser or serve the directory as static files. The optional PDF step requires Python 3 with ReportLab and DejaVu fonts. Run `python pdf.py` after the Node build. The PDF script also creates distribution copies in `/mnt/data`, if available.
+Use Node.js 20+ and run `npm ci` followed by `npm run build`. Serve `dist/` over HTTP. The build validates research outputs and copies the pinned Three.js modules and license locally. Open the map at `/` and the full interactive report at `/report.html`. Both support `?lang=vi|en|zh`. The optional PDF step requires Python 3 with ReportLab and DejaVu fonts. Run `python pdf.py` after the Node build. Existing PDFs are also available on the public site.
 
 | File | Contents |
 |---|---|
@@ -20,6 +20,12 @@ Use Node.js 18+ to run `node build.cjs`. The command assembles the static report
 | dist/evidence.csv | Source-linked observations and attached definitions |
 | dist/events.csv | Dated market and policy events and their status |
 | dist/vehicle-catalog.csv | Vehicle configurations, price basis and public references |
+
+## Diorama
+
+The fictional city is a spatial directory for five sections of the research. Its buildings, roads, station, depot, vegetation and waterfront are generated from a seeded layout in `dist/world.js`. `dist/map-camera.js` handles the orthographic camera, gestures and WebGL rendering. `dist/map.js` contains localized wayfinding. Canvas rendering retains the same camera and world coordinates on devices without WebGL2. The 3D street arrangement does not encode real geographic or fleet data.
+
+Touch: drag to orbit, or pinch and move two fingers to zoom and pan. Mouse: drag, scroll, or Shift+drag to pan. Keyboard: focus the canvas and use arrows, Shift+arrows, plus/minus and Home. District shortcuts and the full report use native controls.
 
 ## Evidence and methodology
 
